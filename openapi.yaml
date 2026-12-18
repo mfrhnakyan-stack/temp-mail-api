@@ -1,0 +1,10 @@
+openapi: 3.1.0
+info:
+  title: Temp Mail API
+  version: 1.0.0
+  description: Temporary email API connection
+
+servers:
+  - url: https://temp-email-api.awsl.uk
+
+paths: {}
